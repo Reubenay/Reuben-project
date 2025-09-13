@@ -1,0 +1,38 @@
+body{
+    background-color: #122118;
+    display: flex;
+      justify-content: center; /* Centers horizontally */
+      align-items: center; /* Centers vertically */
+       min-height: 50vh; /*Ensures body takes full viewport height */
+      margin: 0;
+      font-family: poppins;
+}
+.review{
+    background-color:#1a2e23;
+    border-radius: 10px;
+    text-align: center;
+    /* border: 2px solid black; */
+    /* padding: 10px; */
+    /* height: 22vh;  */
+    margin: 10px;
+    transition: 3s all ease;
+    font-size: 15px;
+    
+}
+.everything{
+    position: relative;
+    top: 30px;
+}
+.img{
+border-radius: 100%;
+height: 100px;
+width: 100px;
+padding-top: 10px;
+
+}
+
+.lp{
+font-size: 10px;
+color: #4bb666;
+align-content: center;
+}
